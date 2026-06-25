@@ -76,7 +76,7 @@ Full-stack MERN application for restaurant operations and customer management.
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/sathvika-reddy-katappagari-7720a53a0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app]
 - Email: [sathvikareddy795@gmail.com]
 
 ---
