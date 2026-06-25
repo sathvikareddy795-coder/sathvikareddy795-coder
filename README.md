@@ -77,8 +77,7 @@ Full-stack MERN application for restaurant operations and customer management.
 ## 🌐 Connect With Me
 
 - LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Portfolio URL]
-- Email: [Your Email]
+- Email: [sathvikareddy795@gmail.com]
 
 ---
 
